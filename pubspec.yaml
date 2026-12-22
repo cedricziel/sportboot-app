@@ -51,7 +51,7 @@ dependencies:
   flutter_platform_widgets: ^10.0.1
 
   # Image handling
-  cached_network_image: ^3.3.0
+  cached_network_image: ^4.1.2
   photo_view: ^0.15.0
 
   # Database
