@@ -62,7 +62,7 @@ dependencies:
   flutter_animate: ^4.5.0
 
   # Crypto utilities
-  crypto: ^3.0.7
+  crypto: ^3.0.8
 
   # Notifications
   flutter_local_notifications: ^20.1.0
