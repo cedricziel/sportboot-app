@@ -65,8 +65,8 @@ dependencies:
   crypto: ^3.0.8
 
   # Notifications
-  flutter_local_notifications: ^20.1.0
-  timezone: ^0.10.1
+  flutter_local_notifications: ^23.2.0
+  timezone: ^0.11.2
   permission_handler: ^13.1.1
 
   # Gamification
