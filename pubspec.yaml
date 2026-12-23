@@ -94,7 +94,7 @@ dev_dependencies:
   # Testing dependencies
   mockito: ^5.9.1
   build_runner: ^2.15.0
-  sqflite_common_ffi: ^2.4.1
+  sqflite_common_ffi: ^2.4.8
 
   # For build scripts
   http: ^1.6.0
