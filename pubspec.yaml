@@ -98,7 +98,7 @@ dev_dependencies:
 
   # For build scripts
   http: ^1.7.0
-  html: ^0.15.4
+  html: ^0.15.8
 
   # Pre-commit hooks for code quality
   flutter_pre_commit: ^0.2.4
